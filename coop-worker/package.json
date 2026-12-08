@@ -9,6 +9,6 @@
     "check": "node --check src/index.js && node --check src/arcade.js && node --test"
   },
   "devDependencies": {
-    "wrangler": "^4.45.0"
+    "wrangler": "^4.171.0"
   }
 }
